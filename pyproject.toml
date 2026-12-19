@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taslab"
+version = "0.1.0"
+description = "A research engine for finding, measuring and verifying improvements to tool-assisted speedruns through deterministic experimentation."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Markandeya Yalamanchi" }]
+keywords = ["tool-assisted speedrun", "deterministic replay", "search", "optimization", "reproducibility"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/markandeyay/TAS-Lab"
+Documentation = "https://github.com/markandeyay/TAS-Lab/tree/main/docs"
+
+[project.scripts]
+taslab = "taslab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
