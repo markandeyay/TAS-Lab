@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 486" width="880" height="486" role="img" aria-label="TAS Lab architecture: search, evaluation and evidence" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>TAS Lab architecture: search, evaluation and evidence</title>
+<text x="0" y="20" font-size="11" font-weight="600" fill="#6e7681" text-anchor="start" letter-spacing="1.2">SEARCH AND EVALUATION</text>
+<text x="606" y="200" font-size="11" font-weight="600" fill="#6e7681" text-anchor="start" letter-spacing="1.2">EVIDENCE</text>
+<rect x="0" y="34" width="250" height="62" rx="3" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="14" y="57" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Specification</text>
+<text x="14" y="76" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">game · algorithm · seed · budget</text>
+<rect x="0" y="124" width="250" height="62" rx="3" fill="#132339" stroke="#519ced" stroke-width="1.5"/>
+<text x="14" y="147" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Search algorithm</text>
+<text x="14" y="166" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">proposes candidate movies</text>
+<rect x="0" y="214" width="250" height="62" rx="3" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="14" y="237" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Problem</text>
+<text x="14" y="256" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">meters the budget, keeps the best</text>
+<rect x="0" y="304" width="250" height="62" rx="3" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="14" y="327" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Evaluator</text>
+<text x="14" y="346" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">replays with checkpoints and workers</text>
+<rect x="0" y="394" width="250" height="62" rx="3" fill="#132339" stroke="#519ced" stroke-width="1.5"/>
+<text x="14" y="417" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Environment</text>
+<text x="14" y="436" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">reset · step · save · load · observe</text>
+<rect x="606" y="214" width="250" height="62" rx="3" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="620" y="237" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Evidence record</text>
+<text x="620" y="256" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">claim, reference movie, best movie</text>
+<rect x="606" y="304" width="250" height="62" rx="3" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="620" y="327" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Journal</text>
+<text x="620" y="346" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">append-only, hash-chained scores</text>
+<rect x="606" y="394" width="250" height="62" rx="3" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="620" y="417" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Verifier</text>
+<text x="620" y="436" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">replays independently, trusts nothing</text>
+<path d="M125 96 L125 124" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122.1 117.6 L125 124 L127.9 117.6" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M85 186 L85 214" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82.1 207.6 L85 214 L87.9 207.6" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M165 214 L165 186" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167.9 192.4 L165 186 L162.1 192.4" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="75" y="204" font-size="11" font-weight="400" fill="#6e7681" text-anchor="end">candidates</text>
+<text x="175" y="204" font-size="11" font-weight="400" fill="#6e7681" text-anchor="start">scores</text>
+<path d="M125 276 L125 304" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122.1 297.6 L125 304 L127.9 297.6" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 366 L125 394" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122.1 387.6 L125 394 L127.9 387.6" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 245 L606 245" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M599.6 247.9 L606 245 L599.6 242.1" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="428" y="237" font-size="11" font-weight="400" fill="#6e7681" text-anchor="middle">best movie and history</text>
+<path d="M250 335 L606 335" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M599.6 337.9 L606 335 L599.6 332.1" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="428" y="327" font-size="11" font-weight="400" fill="#6e7681" text-anchor="middle">every score, as it is obtained</text>
+<path d="M606 425 L250 425" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M256.4 422.1 L250 425 L256.4 427.9" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="428" y="417" font-size="11" font-weight="400" fill="#6e7681" text-anchor="middle">replays both movies from power-on</text>
+<path d="M731 366 L731 394" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M728.1 387.6 L731 394 L733.9 387.6" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M856 245 L878 245 L878 425 L856 425" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M862.4 422.1 L856 425 L862.4 427.9" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="606" y="40" width="14" height="14" rx="2" fill="#132339" stroke="#519ced" stroke-width="1.5"/>
+<text x="630" y="52" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Extension point: register your own</text>
+<text x="606" y="78" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">An environment adapts an emulator or game.</text>
+<text x="606" y="96" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">An algorithm is one function over a Problem.</text>
+</svg>

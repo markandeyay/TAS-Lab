@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 96" width="880" height="96" role="img" aria-label="TAS Lab" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>TAS Lab</title>
+<rect x="0" y="25" width="3.6" height="36" rx="0" fill="#f0f6fc" stroke="none" stroke-width="1"/>
+<rect x="8.4" y="28.6" width="48" height="10.8" rx="0" fill="#6e7681" stroke="none" stroke-width="1"/>
+<rect x="8.4" y="46.6" width="32.4" height="10.8" rx="0" fill="#519ced" stroke="none" stroke-width="1"/>
+<text x="72" y="58" font-size="42" font-weight="600" fill="#f0f6fc" text-anchor="start" letter-spacing="-0.8">TAS Lab</text>
+<line x1="0" y1="95.5" x2="880" y2="95.5" stroke="#3d444d" stroke-width="1" stroke-linecap="butt"/>
+</svg>

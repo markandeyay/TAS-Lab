@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="TAS Lab" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>TAS Lab</title>
+<rect x="0" y="0" width="1280" height="640" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="120" y="208" width="9.6" height="96" rx="0" fill="#1f2328" stroke="none" stroke-width="1"/>
+<rect x="142.4" y="217.6" width="128" height="28.8" rx="0" fill="#818b98" stroke="none" stroke-width="1"/>
+<rect x="142.4" y="265.6" width="86.4" height="28.8" rx="0" fill="#1757ac" stroke="none" stroke-width="1"/>
+<text x="312" y="290" font-size="104" font-weight="600" fill="#1f2328" text-anchor="start" letter-spacing="-2">TAS Lab</text>
+<text x="124" y="404" font-size="32" font-weight="400" fill="#59636e" text-anchor="start">A research engine for finding, measuring and verifying improvements</text>
+<text x="124" y="450" font-size="32" font-weight="400" fill="#59636e" text-anchor="start">to tool-assisted speedruns through deterministic experimentation.</text>
+<line x1="124" y1="520" x2="1156" y2="520" stroke="#d1d9e0" stroke-width="1" stroke-linecap="butt"/>
+<text x="124" y="566" font-size="26" font-weight="400" fill="#818b98" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">github.com/markandeyay/TAS-Lab</text>
+</svg>

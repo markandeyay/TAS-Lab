@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 218" width="880" height="218" role="img" aria-label="From a reference movie to a verified improvement" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>From a reference movie to a verified improvement</title>
+<rect x="0" y="44" width="160" height="116" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="14" y="68" font-size="12" font-weight="400" fill="#818b98" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">1</text>
+<text x="30" y="68" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Reference</text>
+<text x="14" y="94" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">A movie that already</text>
+<text x="14" y="111" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">reaches the goal.</text>
+<path d="M162 102 L178 102" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M171.6 104.9 L178 102 L171.6 99.1" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="180" y="44" width="160" height="116" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="194" y="68" font-size="12" font-weight="400" fill="#818b98" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">2</text>
+<text x="210" y="68" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Search</text>
+<text x="194" y="94" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Propose edits, replay,</text>
+<text x="194" y="111" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">score. Seeded, metered,</text>
+<text x="194" y="128" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">resumable.</text>
+<path d="M342 102 L358 102" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M351.6 104.9 L358 102 L351.6 99.1" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="360" y="44" width="160" height="116" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="374" y="68" font-size="12" font-weight="400" fill="#818b98" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">3</text>
+<text x="390" y="68" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Claim</text>
+<text x="374" y="94" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Best movie, its hash,</text>
+<text x="374" y="111" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">its time and the</text>
+<text x="374" y="128" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">journal head.</text>
+<path d="M522 102 L538 102" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M531.6 104.9 L538 102 L531.6 99.1" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540" y="44" width="160" height="116" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="554" y="68" font-size="12" font-weight="400" fill="#818b98" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">4</text>
+<text x="570" y="68" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Verification</text>
+<text x="554" y="94" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">A fresh process replays</text>
+<text x="554" y="111" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">both movies from</text>
+<text x="554" y="128" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">power-on, twice.</text>
+<path d="M702 102 L718 102" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M711.6 104.9 L718 102 L711.6 99.1" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="720" y="44" width="160" height="116" rx="3" fill="#e7f0fb" stroke="#1757ac" stroke-width="1.5"/>
+<text x="734" y="68" font-size="12" font-weight="400" fill="#818b98" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">5</text>
+<text x="750" y="68" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Verdict</text>
+<text x="734" y="94" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Verified only if every</text>
+<text x="734" y="111" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">check passes.</text>
+<text x="734" y="128" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Otherwise refuted.</text>
+<text x="0" y="20" font-size="11" font-weight="600" fill="#818b98" text-anchor="start" letter-spacing="1.2">OPTIMIZATION</text>
+<line x1="0" y1="28" x2="520" y2="28" stroke="#d1d9e0" stroke-width="1" stroke-linecap="butt"/>
+<text x="540" y="20" font-size="11" font-weight="600" fill="#818b98" text-anchor="start" letter-spacing="1.2">INDEPENDENT VERIFICATION</text>
+<line x1="540" y1="28" x2="880" y2="28" stroke="#d1d9e0" stroke-width="1" stroke-linecap="butt"/>
+<text x="0" y="196" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">The outcome of steps 1 to 3 is a function of the specification alone; steps 4 and 5 recompute it without trusting them.</text>
+</svg>

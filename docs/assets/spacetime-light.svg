@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" role="img" aria-label="Position against time for the reference movie and the best movie found" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Position against time for the reference movie and the best movie found</title>
+<text x="52" y="22" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Where each movie is at every frame</text>
+<text x="52" y="40" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">the reference and the best movie found by the demonstration run</text>
+<line x1="52" y1="372" x2="52" y2="376" stroke="#818b98" stroke-width="1" stroke-linecap="butt"/>
+<text x="52" y="390" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">0</text>
+<line x1="173.1" y1="372" x2="173.1" y2="376" stroke="#818b98" stroke-width="1" stroke-linecap="butt"/>
+<text x="173.1" y="390" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">20</text>
+<line x1="294.1" y1="372" x2="294.1" y2="376" stroke="#818b98" stroke-width="1" stroke-linecap="butt"/>
+<text x="294.1" y="390" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">40</text>
+<line x1="415.2" y1="372" x2="415.2" y2="376" stroke="#818b98" stroke-width="1" stroke-linecap="butt"/>
+<text x="415.2" y="390" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">60</text>
+<line x1="536.3" y1="372" x2="536.3" y2="376" stroke="#818b98" stroke-width="1" stroke-linecap="butt"/>
+<text x="536.3" y="390" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">80</text>
+<line x1="657.4" y1="372" x2="657.4" y2="376" stroke="#818b98" stroke-width="1" stroke-linecap="butt"/>
+<text x="657.4" y="390" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">100</text>
+<line x1="52" y1="372" x2="730" y2="372" stroke="#818b98" stroke-width="1" stroke-linecap="butt"/>
+<text x="391" y="412" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">frame</text>
+<text x="44" y="376" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">0</text>
+<text x="44" y="299.5" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">60</text>
+<text x="44" y="223" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">120</text>
+<text x="44" y="146.5" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">180</text>
+<text x="44" y="70" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">240</text>
+<text x="44" y="54" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">cell</text>
+<line x1="52" y1="66" x2="730" y2="66" stroke="#d1d9e0" stroke-width="1" stroke-linecap="butt"/>
+<text x="740" y="70" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">goal</text>
+<line x1="52" y1="314.6" x2="730" y2="314.6" stroke="#d1d9e0" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="314.6" x2="76.2" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="112.5" y1="314.6" x2="136.8" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="173.1" y1="314.6" x2="197.3" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="233.6" y1="314.6" x2="257.8" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="294.1" y1="314.6" x2="318.4" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="354.7" y1="314.6" x2="378.9" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="415.2" y1="314.6" x2="439.4" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="475.8" y1="314.6" x2="500" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="536.3" y1="314.6" x2="560.5" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="596.8" y1="314.6" x2="621" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="657.4" y1="314.6" x2="681.6" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="717.9" y1="314.6" x2="730" y2="314.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<text x="740" y="318.6" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">gate, open 4 in 10</text>
+<line x1="52" y1="257.2" x2="730" y2="257.2" stroke="#d1d9e0" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="257.2" x2="64.1" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="88.3" y1="257.2" x2="100.4" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="124.6" y1="257.2" x2="136.8" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="161" y1="257.2" x2="173.1" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="197.3" y1="257.2" x2="209.4" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="233.6" y1="257.2" x2="245.7" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="269.9" y1="257.2" x2="282" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="306.2" y1="257.2" x2="318.4" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="342.6" y1="257.2" x2="354.7" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="378.9" y1="257.2" x2="391" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="415.2" y1="257.2" x2="427.3" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="451.5" y1="257.2" x2="463.6" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="487.9" y1="257.2" x2="500" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="524.2" y1="257.2" x2="536.3" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="560.5" y1="257.2" x2="572.6" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="596.8" y1="257.2" x2="608.9" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="633.1" y1="257.2" x2="645.2" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="669.5" y1="257.2" x2="681.6" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="705.8" y1="257.2" x2="717.9" y2="257.2" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<text x="740" y="261.2" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">gate, open 2 in 6</text>
+<line x1="52" y1="208.8" x2="730" y2="208.8" stroke="#d1d9e0" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="208.8" x2="76.2" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="112.5" y1="208.8" x2="136.8" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="173.1" y1="208.8" x2="197.3" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="233.6" y1="208.8" x2="257.8" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="294.1" y1="208.8" x2="318.4" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="354.7" y1="208.8" x2="378.9" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="415.2" y1="208.8" x2="439.4" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="475.8" y1="208.8" x2="500" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="536.3" y1="208.8" x2="560.5" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="596.8" y1="208.8" x2="621" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="657.4" y1="208.8" x2="681.6" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="717.9" y1="208.8" x2="730" y2="208.8" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<text x="740" y="212.8" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">gate, open 4 in 10</text>
+<line x1="52" y1="147.6" x2="730" y2="147.6" stroke="#d1d9e0" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="147.6" x2="64.1" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="88.3" y1="147.6" x2="100.4" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="124.6" y1="147.6" x2="136.8" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="161" y1="147.6" x2="173.1" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="197.3" y1="147.6" x2="209.4" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="233.6" y1="147.6" x2="245.7" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="269.9" y1="147.6" x2="282" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="306.2" y1="147.6" x2="318.4" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="342.6" y1="147.6" x2="354.7" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="378.9" y1="147.6" x2="391" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="415.2" y1="147.6" x2="427.3" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="451.5" y1="147.6" x2="463.6" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="487.9" y1="147.6" x2="500" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="524.2" y1="147.6" x2="536.3" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="560.5" y1="147.6" x2="572.6" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="596.8" y1="147.6" x2="608.9" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="633.1" y1="147.6" x2="645.2" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="669.5" y1="147.6" x2="681.6" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="705.8" y1="147.6" x2="717.9" y2="147.6" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<text x="740" y="151.6" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">gate, open 2 in 6</text>
+<line x1="52" y1="97.9" x2="730" y2="97.9" stroke="#d1d9e0" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="97.9" x2="70.2" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="112.5" y1="97.9" x2="130.7" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="173.1" y1="97.9" x2="191.2" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="233.6" y1="97.9" x2="251.8" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="294.1" y1="97.9" x2="312.3" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="354.7" y1="97.9" x2="372.8" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="415.2" y1="97.9" x2="433.4" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="475.8" y1="97.9" x2="493.9" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="536.3" y1="97.9" x2="554.4" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="596.8" y1="97.9" x2="615" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="657.4" y1="97.9" x2="675.5" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<line x1="717.9" y1="97.9" x2="730" y2="97.9" stroke="#59636e" stroke-width="3" stroke-linecap="butt"/>
+<text x="740" y="101.9" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">gate, open 3 in 10</text>
+<path d="M52 372 L58.1 370.7 L64.1 368.2 L70.2 364.4 L76.2 360.5 L82.3 356.7 L88.3 352.9 L94.4 349.1 L100.4 345.2 L106.5 341.4 L112.5 341.4 L118.6 340.1 L124.6 337.6 L130.7 333.8 L136.8 329.9 L142.8 326.1 L148.9 322.3 L154.9 318.4 L161 315.9 L167 315.9 L173.1 314.6 L179.1 312.1 L185.2 308.2 L191.2 304.4 L197.3 300.6 L203.3 296.8 L209.4 292.9 L215.4 289.1 L221.5 287.9 L227.6 286.6 L233.6 284 L239.7 280.2 L245.7 276.4 L251.8 272.6 L257.8 268.7 L263.9 264.9 L269.9 262.4 L276 258.5 L282 258.5 L288.1 258.5 L294.1 258.5 L300.2 258.5 L306.2 257.2 L312.3 254.7 L318.4 250.9 L324.4 247.1 L330.5 243.2 L336.5 239.4 L342.6 235.6 L348.6 231.8 L354.7 227.9 L360.7 224.1 L366.8 220.3 L372.8 216.5 L378.9 213.9 L384.9 210.1 L391 210.1 L397.1 210.1 L403.1 210.1 L409.2 210.1 L415.2 208.8 L421.3 206.2 L427.3 202.4 L433.4 199.9 L439.4 196.1 L445.5 192.2 L451.5 188.4 L457.6 184.6 L463.6 180.8 L469.7 178.2 L475.8 176.9 L481.8 174.4 L487.9 173.1 L493.9 170.6 L500 166.7 L506 162.9 L512.1 159.1 L518.1 155.2 L524.2 151.4 L530.2 147.6 L536.3 143.8 L542.3 141.2 L548.4 137.4 L554.4 133.6 L560.5 129.8 L566.6 125.9 L572.6 122.1 L578.7 118.3 L584.7 114.4 L590.8 110.6 L596.8 106.8 L602.9 103 L608.9 99.1 L615 99.1 L621 99.1 L627.1 99.1 L633.1 99.1 L639.2 99.1 L645.2 99.1 L651.3 99.1 L657.4 97.9 L663.4 95.3 L669.5 91.5 L675.5 87.7 L681.6 83.9 L687.6 80 L693.7 76.2 L699.7 72.4 L705.8 69.8 L711.8 66" fill="none" stroke="#818b98" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52 372 L58.1 370.7 L64.1 368.2 L70.2 364.4 L76.2 360.5 L82.3 356.7 L88.3 352.9 L94.4 349.1 L100.4 345.2 L106.5 341.4 L112.5 337.6 L118.6 337.6 L124.6 336.3 L130.7 333.8 L136.8 329.9 L142.8 326.1 L148.9 323.6 L154.9 321 L161 318.4 L167 315.9 L173.1 312.1 L179.1 308.2 L185.2 304.4 L191.2 300.6 L197.3 296.8 L203.3 292.9 L209.4 290.4 L215.4 287.9 L221.5 285.3 L227.6 281.5 L233.6 277.6 L239.7 273.8 L245.7 270 L251.8 266.2 L257.8 262.4 L263.9 258.5 L269.9 254.7 L276 250.9 L282 247.1 L288.1 243.2 L294.1 239.4 L300.2 235.6 L306.2 231.8 L312.3 227.9 L318.4 224.1 L324.4 220.3 L330.5 216.5 L336.5 212.6 L342.6 210.1 L348.6 210.1 L354.7 208.8 L360.7 206.2 L366.8 202.4 L372.8 197.3 L378.9 190.9 L384.9 184.6 L391 178.2 L397.1 171.8 L403.1 165.4 L409.2 159.1 L415.2 152.7 L421.3 146.3 L427.3 140 L433.4 133.6 L439.4 127.2 L445.5 120.8 L451.5 114.4 L457.6 109.4 L463.6 104.2 L469.7 99.1 L475.8 92.8 L481.8 86.4 L487.9 80 L493.9 74.9 L500 68.6 L506 66" fill="none" stroke="#1757ac" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="711.8" cy="66" r="3.2" fill="#818b98" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="506" cy="66" r="4" fill="#1757ac" stroke="#ffffff" stroke-width="1.5"/>
+<text x="711.8" y="54" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">reference  109</text>
+<text x="506" y="54" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">best  75</text>
+<text x="332.6" y="180.1" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">waits for the gate on the boost pad,</text>
+<text x="332.6" y="194.1" font-size="11" font-weight="400" fill="#59636e" text-anchor="end">then runs at the higher speed</text>
+</svg>
