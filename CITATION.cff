@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "TAS Lab"
+abstract: "A research engine for finding, measuring and verifying improvements to tool-assisted speedruns through deterministic experimentation."
+type: software
+authors:
+  - family-names: Yalamanchi
+    given-names: Markandeya
+version: 0.1.0
+date-released: 2026-12-19
+repository-code: "https://github.com/markandeyay/TAS-Lab"
+keywords:
+  - tool-assisted speedrun
+  - deterministic replay
+  - search
+  - reproducibility
